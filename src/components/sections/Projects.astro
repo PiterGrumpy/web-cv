@@ -1,0 +1,101 @@
+---
+import Section from "@/components/section.astro";
+import { projects } from "@cv";
+
+const featured = projects["featured"];
+const others = projects["other"];
+---
+
+<Section title="Proyectos">
+    {featured.map(({ name, description, technologies, highlights }) => {
+        return (
+            <ul>
+                <li>
+                    <article>
+                        <header>
+                            <div>
+                                <h5>{name}</h5>
+                                <h6>{description}</h6>
+                            </div>
+                        </header>
+                        <div>
+                            <p>{highlights}</p>
+                        </div>
+                        <footer>
+                            <ul class="technologies">
+                                {technologies.map((skill) => (
+                                    <li>
+                                        <span>{skill}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </footer>
+                    </article>
+                </li>
+            </ul>
+        );
+    })}
+    <ul class="others-projects">
+        {others.map((project) => (
+            <li>
+                <p>
+                    {project.description}
+                </p>
+            </li>
+        ))}
+    </ul>
+</Section>
+
+<style>
+    li {
+        margin-bottom: 10px;
+    }
+
+    article h5 {
+        font-weight: 500;
+        color: #e71ed6;
+        margin-bottom: 4px;
+    }
+
+    article h6 {
+        color: #555;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 6px;
+    }
+
+    footer {
+        margin-bottom: 15px;
+        margin-top: 6px;
+    }
+
+    .technologies {
+        display: inline-flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .technologies li {
+        border-radius: 6px;
+        background: #eee;
+        color: black;
+        font-size: 0.7rem;
+        font-weight: 500;
+        padding: 0.2rem 0.6rem;
+    }
+
+    .others-projects {
+        list-style: disc;
+    }
+    .others-projects li {
+        color: #666;
+        font-size: 0.8rem;
+        line-height: 1.5;
+        margin: 0.2rem;
+        text-wrap: pretty;
+    }
+</style>

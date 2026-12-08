@@ -1,0 +1,207 @@
+{
+  "basics": {
+    "name": "Pedro J. Muñoz",
+    "label": "Desarrollador web e Inteligencia Artificial",
+    "email": "aamm.pedro@gmail.com",
+    "phone": "+34 629 69 07 12",
+    "image": "https://avatars.githubusercontent.com/u/134382187?v=4",
+    "location": {
+      "postalCode": "08012",
+      "city": "Barcelona",
+      "countryCode": "ES"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "pitergrumpy",
+        "url": "https://github.com/pitergrumpy"
+      }
+    ],
+    "summary": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) y especialización en Inteligencia Artificial y Big Data. Conocimientos de Java, PHP, Python, Machine Learning y desarrollo web, junto con experiencia en proyectos personales que abarcan aplicaciones web, integración de APIs y herramientas de escritorio. Interés en el desarrollo de soluciones basadas en IA y tecnologías backend."
+  },
+  "work": [
+    {
+      "company": "Strategying",
+      "position": "Desarrollador web",
+      "location": "Barcelona",
+      "startDate": "2023",
+      "endDate": null,
+      "summary": [
+        "Desarrollo y mantenimiento de funcionalidades web con Laravel y Livewire.",
+        "Implementación de operaciones CRUD y gestión de bases de datos.",
+        "Resolución de incidencias y apoyo en mantenimiento de aplicaciones."
+      ],
+      "technologies": [
+        "Laravel",
+        "Livewire"
+      ]
+    }
+  ],
+  "projects": {
+    "title": "Proyectos personales",
+    "period": "Desde 2020 hasta la fecha",
+    "featured": [
+      {
+        "name": "Nihongo Translate",
+        "description": "Aplicación de traducción español-japonés.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Tailwind CSS",
+          "API de Gemini"
+        ],
+        "highlights": [
+          "Traducción y explicaciones gramaticales asistidas por IA."
+        ]
+      },
+      {
+        "name": "Barna Bite Roulette",
+        "description": "Aplicación de generación de planes de ocio.",
+        "technologies": [
+          "Astro",
+          "React",
+          "JavaScript",
+          "CSS"
+        ],
+        "highlights": [
+          "Genera planes de ocio gastronómico de manera aleatoria en Barcelona."
+        ]
+      },
+      {
+        "name": "Instalador de mod de traducción y doblaje",
+        "description": "Aplicación de escritorio para la instalación de un mod de traducción y doblaje.",
+        "technologies": [
+          "Java",
+          "Java Swing"
+        ],
+        "highlights": [
+          "Interfaz gráfica que facilita la instalación de un mod de doblaje y traducción del videojuego Blood Omen."
+        ]
+      }
+    ],
+    "otherTitle": "Otros proyectos personales",
+    "other": [
+      {
+        "name": "Plataforma multimedia",
+        "description": "Plataforma multimedia con gestión de usuarios y panel de administración.",
+        "technologies": []
+      },
+      {
+        "name": "Chat multiusuario",
+        "description": "Chat multiusuario con comunicación mediante sockets.",
+        "technologies": []
+      },
+      {
+        "name": "Landing page de escritora independiente",
+        "description": "Landing page de escritora independiente.",
+        "technologies": []
+      },
+      {
+        "name": "Aplicación de logros con realidad aumentada",
+        "description": "Aplicación de logros con reconocimiento de imágenes y realidad aumentada.",
+        "technologies": [
+          "Three.js",
+          "MindAR"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "programming": {
+      "title": "Habilidades para la programación",
+      "description": "Las tecnologías con las que estoy más familiarizado son:",
+      "keywords": [
+        "Java",
+        "JavaScript",
+        "PHP",
+        "Laravel",
+        "Python",
+        "CSS",
+        "HTML",
+        "Astro",
+        "Bootstrap",
+        "Git",
+        "Livewire",
+        "PostgreSQL",
+        "MySQL",
+        "Node.js",
+        "Linux",
+        "Docker",
+        "Machine Learning"
+      ]
+    },
+    "other": {
+      "title": "Otras tecnologías",
+      "description": "Otras tecnologías con las que también he trabajado:",
+      "keywords": [
+        "Vue",
+        "React",
+        "Blade",
+        "Bash",
+        "XML",
+        "Power BI",
+        "Google Cloud",
+        "NumPy",
+        "Jupyter",
+        "MongoDB",
+        "Nginx",
+        "WordPress",
+        "Three.js",
+        "MindAR",
+	"PyThorch"
+      ]
+    },
+    "complementary": {
+      "title": "Habilidades complementarias",
+      "description": "Tecnologías que podrían ser de utilidad:",
+      "keywords": [
+        "Adobe Photoshop",
+        "Adobe Premiere",
+        "Adobe Audition",
+        "Adobe InDesign",
+        "Paquete Microsoft Office"
+      ]
+    }
+  },
+  "languages": [
+    {
+      "language": "Castellano",
+      "level": "Nativo"
+    },
+    {
+      "language": "Catalán",
+      "level": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "level": "B2",
+      "details": "Puedo leer cualquier tipo de texto y documentación y seguir una conversación básica."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Institut TIC",
+      "location": "Barcelona",
+      "studyType": "Curso de especialización",
+      "area": "Inteligencia Artificial y Big Data (CEIABD)",
+      "hours": 600,
+      "startDate": "Septiembre de 2026",
+      "endDate": "Junio de 2027"
+    },
+    {
+      "institution": "IES Escola del Treball",
+      "location": "Barcelona",
+      "studyType": "Técnico Superior",
+      "area": "Desarrollo de Aplicaciones Web (DAW)",
+      "hours": 2400,
+      "startDate": "Septiembre de 2021",
+      "endDate": "Mayo de 2023"
+    }
+  ],
+  "meta": {
+    "source": "Curriculum vitae.pdf",
+    "language": "es",
+    "lastUpdated": "2026-12-02"
+  }
+}

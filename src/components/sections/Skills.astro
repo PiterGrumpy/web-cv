@@ -1,0 +1,77 @@
+---
+import Section from "@/components/section.astro";
+import { skills } from "@cv";
+
+const main_skills = skills["programming"]["keywords"];
+const main_skills_title = skills["programming"]["title"];
+const main_skills_description = skills["programming"]["description"];
+
+const other_skills = skills["other"]["keywords"];
+const other_skills_title = skills["other"]["title"];
+const other_skills_description = skills["other"]["description"];
+---
+
+<Section title="Competencias">
+    <div class="content">
+        <article>
+            <h5>{main_skills_title}</h5>
+            <h6>{main_skills_description}</h6>
+            <ul>
+                {main_skills.map((skill) => (
+                    <li>
+                        <span>
+                            {skill}
+                        </span>
+                    </li>
+                ))}
+            </ul>
+        </article>
+
+        <article>
+            <h5>{other_skills_title}</h5>
+            <h6>{other_skills_description}</h6>
+            <ul>
+                {other_skills.map((skill) => (
+                    <li>
+                        <span>
+                            {skill}
+                        </span>
+                    </li>
+                ))}
+            </ul>
+        </article>
+    </div>
+</Section>
+
+<style>
+    .content{
+        display: flex;
+        flex-direction: column;
+        gap: 20;
+    }
+    ul {
+        display: inline-flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    li {
+        border-radius: 6px;
+        background: #eee;
+        color: black;
+        font-size: 0.8rem;
+        font-weight: 500;
+        padding: 0.2rem 0.6rem;
+    }
+
+    article h5 {
+        font-weight: 500;
+        color: #e71ed6;
+        margin-bottom: 4px;
+    }
+
+    article h6 {
+        color: #555;
+        margin-bottom: 15px;
+    }
+</style>
