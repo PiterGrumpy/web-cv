@@ -1,13 +1,21 @@
 ---
-import Section from "@/components/section.astro"
-import {education} from "@cv"
+import Section from "@/components/section.astro";
+import { education } from "@cv";
 ---
 
 <Section title="Formación">
-     <ul>
-        {education.map(({institution, location, studyType, startDate, endDate, area, hours}) => {
-            return(
-                <ul>
+    <ul>
+        {education.map(
+            ({
+                institution,
+                location,
+                studyType,
+                startDate,
+                endDate,
+                area,
+                hours,
+            }) => {
+                return (
                     <li>
                         <article>
                             <header>
@@ -16,19 +24,21 @@ import {education} from "@cv"
                                     <h5>{location}</h5>
                                     <h6>{studyType}</h6>
                                 </div>
-                                <time>{endDate ? `${startDate} - ${endDate}` : startDate}</time>
+                                <time>
+                                    {endDate
+                                        ? `${startDate} - ${endDate}`
+                                        : startDate}
+                                </time>
                             </header>
                             <footer>
                                 <p>{area}</p>
                                 <p>{hours} horas de formación</p>
                             </footer>
-                                
-                            
                         </article>
                     </li>
-                </ul>
-            )
-        })}
+                );
+            },
+        )}
     </ul>
 </Section>
 
@@ -36,21 +46,20 @@ import {education} from "@cv"
     ul {
         display: flex;
         flex-direction: column;
-        gap:  32px;
+        gap: 32px;
     }
-    article h4{
+    article h4 {
         font-weight: 500;
         color: #e71ed6;
         margin-bottom: 4px;
     }
 
-    article h5{
+    article h5 {
         font-weight: 400;
         color: #222;
     }
 
-    article h6{
-        
+    article h6 {
         color: #555;
     }
 

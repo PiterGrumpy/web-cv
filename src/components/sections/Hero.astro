@@ -29,7 +29,7 @@ const SOCIAL_ICONS: Record<string, any> = {
             <footer class="no-print">
                 {phone && (
                     <a
-                        href={`mailto:${phone}`}
+                        href={`tel:${phone}`}
                         title={`Llamar por teléfono a ${phone}`}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -98,7 +98,7 @@ const SOCIAL_ICONS: Record<string, any> = {
     img {
         aspect-ratio: 1 / 1;
         object-fit: cover;
-        width: 128;
+        width: 128px;
         border-radius: 6px;
     }
 

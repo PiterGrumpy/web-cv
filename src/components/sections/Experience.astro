@@ -1,15 +1,13 @@
 ---
-import Section from "@/components/section.astro"
-import { work } from "@cv"
-
-
+import Section from "@/components/section.astro";
+import { work } from "@cv";
 ---
 
 <Section title="Experiencia">
     <ul>
-        {work.map(({company, position, location, startDate, endDate, summary}) => {
-            return(
-                <ul>
+        {work.map(
+            ({ company, position, location, startDate, endDate, summary }) => {
+                return (
                     <li>
                         <article>
                             <header>
@@ -18,18 +16,20 @@ import { work } from "@cv"
                                     <h5>{location}</h5>
                                     <h6>{position}</h6>
                                 </div>
-                                <time>{endDate ? `${startDate} - ${endDate}` : startDate}</time>
+                                <time>
+                                    {endDate
+                                        ? `${startDate} - ${endDate}`
+                                        : startDate}
+                                </time>
                             </header>
                             <footer>
                                 <p>{summary}</p>
                             </footer>
-                                
-                            
                         </article>
                     </li>
-                </ul>
-            )
-        })}
+                );
+            },
+        )}
     </ul>
 </Section>
 
@@ -37,7 +37,7 @@ import { work } from "@cv"
     ul {
         display: flex;
         flex-direction: column;
-        gap:  32px;
+        gap: 32px;
     }
     article h4 {
         font-weight: 500;
